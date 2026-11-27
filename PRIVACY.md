@@ -4,9 +4,6 @@ Yayımcı / Publisher: YY Software Studio
 Son güncelleme / Last updated: 2026-11-27
 İletişim / Contact: 2y3dstudio@gmail.com
 
-> Bu metin PAM'in koduna bakılarak yazıldı (2026-11-26). Programa internete bağlanan yeni bir özellik eklendiğinde
-> güncellenmelidir (Store kuralı 10.5.1). Köşeli parantezli alanlar yayımlanmadan önce doldurulmalı.
-
 ---
 
 ## Türkçe
